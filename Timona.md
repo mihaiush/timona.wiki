@@ -81,6 +81,25 @@ foo-berlin-live-blue:
     PRODUCT: foo
     STAGE: live
 ```
+### Show status
+```
+$ timona status foo-berlin-live-blue
+
+foo-berlin-live-blue:
+  values: t_values.yaml
+  variables:
+    CLUSTER: k8s-berlin-live
+    COLOR: blue
+    LOCATION: berlin
+    NAMESPACE: foo
+    PRODUCT: foo
+    STAGE: live
+
+NAME                    NAMESPACE     REVISION      UPDATED                                         STATUS          CHART            APP VERSION
+foo-berlin-live-blue    foo           1             2023-04-26 10:18:47.391345865 +0300 EEST        deployed        foo-1.0.13       6.3.2      
+
+```
+
 ## Other actions available:
 ```
 $ timona
