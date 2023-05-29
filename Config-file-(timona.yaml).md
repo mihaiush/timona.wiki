@@ -17,3 +17,6 @@
 |`  helm:`|Helm configuration|-|Y|
 |`    command: HELM-BIN`|Helm binary (`helm`)|-|Y|
 |`    flags: HELM-FLAGS`|Helm global flags(`--kube-context {{ .Env.CLUSTER }} --namespace {{ .Env.NAMESPACE }}`). It can contain envvars.|-|Y|
+|`    wait: BOOLEAN`|Should helm update/uninstall wait ?|`false`|N|
+|`    timeout: TIMEOUT`|Wait timeout (`5m`)|-|N|
+|`values: PATH`|Template file, it will be render and pass with `-f` to helm|-|Y|
