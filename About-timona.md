@@ -24,7 +24,7 @@ Starting from an yaml configuration file placed in the root of a helm chart you 
 config:
   tmp: /tmp
   template:
-    regex: '\.Env.[a-zA-Z_][a-zA-Z0-9_]*'
+    regex: '\.Env\.[a-zA-Z_][a-zA-Z0-9_]*'
     command:
       render: gomplate
       version: gomplate -v
