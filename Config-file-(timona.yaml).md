@@ -8,4 +8,7 @@
 |`config:`|Configuration|-|Y|
 |`  tmp: PATH`|Temporary data folder|-|Y|
 |`  template:`|Templating engine|-|Y|
-|`    regex: PYTHON-REGEX`|Regex used by the engine to identify variables(e.g.: `\.Env\.[a-zA-Z_][a-zA-Z0-9_]*` for gomplate).|-|N|
+|`    regex: PYTHON-REGEX`|Regex used by the engine to identify variables(`\.Env\.[a-zA-Z_][a-zA-Z0-9_]*` for gomplate).|-|N|
+|`    command:`|Shell commands|-|Y|
+|`      render: RENDER-SHELL-CMD`|Render command. I should read the template from stdin, use environment variables and put result on stdout (`gomplate`)|-|Y|
+|`      version: VER-SHELL-CMD`|Version command. It should output the version of the templating engine(`gomplate -v`)|-|Y|
