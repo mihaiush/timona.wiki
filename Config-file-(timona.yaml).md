@@ -12,3 +12,4 @@
 |`    command:`|Shell commands|-|Y|
 |`      render: RENDER-SHELL-CMD`|Render command. I should read the template from stdin, use environment variables and put result on stdout (`gomplate`)|-|Y|
 |`      version: VER-SHELL-CMD`|Version command. It should output the version of the templating engine(`gomplate -v`)|-|Y|
+|`      stderr: VAL`|What to do if the render command returns data on stderr but exit code is 0. If `VAL` unset ignore, if `print` print on stderr and if `error` raise exception|-|N|
