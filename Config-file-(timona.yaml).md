@@ -29,3 +29,32 @@
 |`    matrix:`|Matrix variables. Generate all the possible combinations for all the matrix items|
 |`      - VAR_NAME_1: [VAR_VALUE_11, VAR_VALUE_12]`|`VAR_VALUE` :heavy_dollar_sign:|
 |`        VAR_NAME_2: VAR_VALUE_2`||
+
+# Sample
+```
+config:
+  tmp: /tmp
+  template:
+    regex: '\.Env\.[a-zA-Z_][a-zA-Z0-9_]*'
+    command:
+      render: gomplate
+      version: gomplate -v
+  helm:
+    command: helm 
+    flags: '--kube-context {{ .Env.CLUSTER }} --namespace {{ .Env.NAMESPACE }}'
+
+values: t_values.yaml
+
+variables:
+    NAMESPACE: '{{ .Env.PRODUCT }}'
+    CLUSTER: 'k8s-{{ .Env.LOCATION }}-{{ .Env.STAGE }}' 
+
+releases:
+  '{{ .Env.PRODUCT }}-{{ .Env.LOCATION }}-{{ .Env.STAGE }}-{{ .Env.COLOR }}':
+    variables:
+      PRODUCT: foo
+    matrix:
+      - STAGE: [live, qa]
+        LOCATION: [paris, berlin]
+        COLOR: [red, green, blue]
+```
