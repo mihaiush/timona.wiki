@@ -123,4 +123,4 @@ namespace: {{ .Env.NAMESPACE }}
 stage: {{ .Env.STAGE }}
 color: {{ .Env.COLOR }}
 ```
-it is rendered using the release environment and passed with -f to helm commands.
+it is rendered using the release environment and passed with `-f` to helm commands.
