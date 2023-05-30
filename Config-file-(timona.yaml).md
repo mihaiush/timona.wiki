@@ -20,3 +20,12 @@
 |`    wait: BOOLEAN`|Should helm update/uninstall wait ? Default `false`|
 |`    timeout: TIMEOUT`|Wait timeout<br>e.g.:`5m`|
 |`values: PATH`|Template file, it will be render and pass with `-f` to helm.<br>:triangular_flag_on_post:|
+|`variables:`|Global variables.|
+|`  VAR_NAME: VAR_VALUE`|`VAR_VALUE` :heavy_dollar_sign:|
+|`releases:`|Releases|
+|`  RELEASE_NAME:`|:triangular_flag_on_post: :heavy_dollar_sign:|
+|`    variables:`|Local variables.|
+|`      VAR_NAME: VAR_VALUE`|`VAR_VALUE` :heavy_dollar_sign:|
+|`    matrix:`|Matrix variables. Generate all the possible combinations for all the matrix items|
+|`      - VAR_NAME_1: [VAR_VALUE_11, VAR_VALUE_12]`|`VAR_VALUE` :heavy_dollar_sign:|
+|`        VAR_NAME_2: VAR_VALUE_2`||
