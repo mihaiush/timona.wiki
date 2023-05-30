@@ -31,6 +31,7 @@
 |`        VAR_NAME_2: VAR_VALUE_2`||
 
 # Sample
+## common.yaml
 ```
 config:
   tmp: /tmp
@@ -39,16 +40,22 @@ config:
     command:
       render: gomplate
       version: gomplate -v
+      regex: error
   helm:
     command: helm 
     flags: '--kube-context {{ .Env.CLUSTER }} --namespace {{ .Env.NAMESPACE }}'
+    wait: true
+    timeout: 10m
 
 values: t_values.yaml
 
 variables:
     NAMESPACE: '{{ .Env.PRODUCT }}'
     CLUSTER: 'k8s-{{ .Env.LOCATION }}-{{ .Env.STAGE }}' 
-
+```
+## timona.yaml
+```
+include: [common.yaml]
 releases:
   '{{ .Env.PRODUCT }}-{{ .Env.LOCATION }}-{{ .Env.STAGE }}-{{ .Env.COLOR }}':
     variables:
