@@ -10,7 +10,7 @@ Starting from an yaml configuration file placed in the root of a helm chart you 
 * deploy, delete, get status of releases,
 * view differences between config and deployed versions (_helm diff_).
 
-# Requirments
+# Requirements
 1. helm, https://github.com/helm/helm
 2. helm-diff plugin, https://github.com/databus23/helm-diff
 3. a command line templating tool which can get the template from stdin, the variables from environment and it can output the result to stdout. It was tested with:
