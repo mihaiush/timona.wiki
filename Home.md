@@ -19,7 +19,7 @@ Starting from an yaml configuration file placed in the root of a helm chart you 
 4. python (>3.7)
 
 # Usage example
-## Config file (_timona.yaml_):
+## Config file (_timona.yaml_)
 ```
 config:
   tmp: /tmp
@@ -48,7 +48,7 @@ releases:
         COLOR: [red, green, blue]
 
 ```
-## List releases:
+## List releases
 ```
 $ timona releases
 
@@ -65,7 +65,7 @@ $ timona releases
   foo-paris-qa-green
   foo-paris-qa-red
 ```
-## Show environment for a release:
+## Show environment for a release
 ```
 $ timona env foo-berlin-live-blue
 
@@ -98,7 +98,7 @@ foo-berlin-live-blue    foo           1             2023-04-26 10:18:47.39134586
 
 ```
 
-## Other actions available:
+## Other actions available
 ```
 $ timona
 
@@ -115,7 +115,7 @@ COMMANDS:
   delete RELEASE   - delete
   version          - show version(s)
 ```
-## Values file:
+## Values file
 ```
 $ cat t_values.yaml
 
