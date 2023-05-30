@@ -16,4 +16,4 @@ COMMANDS:
   version          - show version(s)
 ```
 # Running timona
-You need to run timona in the root folder of the helm chart. timona.yaml has to be placed in the same folder also.
+You need to run timona in the root folder of the helm chart. timona.yaml has to be placed in the same folder.
