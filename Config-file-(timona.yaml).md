@@ -2,7 +2,7 @@
 
 |Section<br><br><img width=600>|Description<br>:triangular_flag_on_post: `required`<br>:heavy_dollar_sign: `can contain envvars`|
 |:--|:--|
-|`#+FILE`|Include another file in place before yaml de-serialization.If name starts with `http(s)://` it is pulled from a remote server.Useful if you want to define yaml anchors in one file style="color:blue;"and use them in another one.|
+|`#+FILE`|Include another file in place before yaml de-serialization. If name starts with `http(s)://` it is pulled from a remote server. Useful if you want to define yaml anchors in one file style="color:blue;"and use them in another one.|
 |`include:`|Include data from another yaml file. Included data is deep-merged.|
 |`  - FILE`|local|
 |`  - https://SERVER/FILE`|remote|
@@ -11,7 +11,7 @@
 |`  template:`|Templating engine|
 |`    regex: PYTHON-REGEX`|Regex used by the engine to identify variables.<br>e.g.:`\.Env\.[a-zA-Z_][a-zA-Z0-9_]*`|
 |`    command:`|Shell commands|
-|`      render: RENDER-SHELL-CMD`|Render command. I should read the template from stdin, use environment variables and put result on stdout <br>e.g.:`gomplate`<br>:triangular_flag_on_post:|
+|`      render: RENDER-SHELL-CMD`|Render command. It should read the template from stdin, use environment variables to render and put result on stdout. Also it should return an error if the template contains an unknown variable.<br>e.g.:`gomplate`<br>:triangular_flag_on_post:|
 |`      version: VER-SHELL-CMD`|Version command. It should output the version of the templating engine<br>e.g.:`gomplate -v`<br>:triangular_flag_on_post:|
 |`      stderr: VAL`|What to do if the render command returns data on stderr but exit code is 0. If `VAL` unset ignore, if `print` print on stderr and if `error` raise exception|
 |`  helm:`|Helm configuration|
