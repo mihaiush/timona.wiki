@@ -1,1 +1,1 @@
-https://github.com/mihaiush/timona/blob/ec1974b11a3156c2d7adb18db452ccedcd363a03/timona/template/module_jinja2.py
+See [module_jinja2.py](https://github.com/mihaiush/timona/blob/main/timona/template/module_jinja2.py) for an example.
