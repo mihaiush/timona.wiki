@@ -13,10 +13,13 @@ Starting from an yaml configuration file placed in the root of a helm chart you 
 # Requirements
 1. helm, https://github.com/helm/helm
 2. helm-diff plugin, https://github.com/databus23/helm-diff
-3. a command line templating tool which can get the template from stdin, the variables from environment and it can output the result to stdout. It was tested with:
+3. a command line templating tool . It was tested with:
    - esh, https://github.com/jirutka/esh
    - gomplate, https://github.com/hairyhenderson/gomplate
 4. python (>3.7)
+
+# Install
+`pip install timona`
 
 # Usage example
 ## Config file (_timona.yaml_)
