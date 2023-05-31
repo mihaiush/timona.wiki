@@ -10,7 +10,8 @@
 |`  tmp: PATH`|Temporary data folder<br>:triangular_flag_on_post:|
 |`  template:`|Templating engine|
 |`    regex: PYTHON-REGEX`|Regex used by the engine to identify variables.<br>e.g.:`\.Env\.[a-zA-Z_][a-zA-Z0-9_]*`|
-|`    command:`|Shell commands|
+|`    module: PYTHON-MODULE`|Use a python module for templating. It can be the name of an internal module (only option is `jinja2`) or the name of a local or remote (`http(s)://`) file ending with `.py`.|
+|`    command:`|Shell commands. If `module` is defined this section is ignored.|
 |`      render: RENDER-SHELL-CMD`|Render command. It should read the template from stdin, use environment variables to render and put result on stdout. Also it should return an error if the template contains an unknown variable.<br>e.g.:`gomplate`<br>:triangular_flag_on_post:|
 |`      version: VER-SHELL-CMD`|Version command. It should output the version of the templating engine<br>e.g.:`gomplate -v`<br>:triangular_flag_on_post:|
 |`      stderr: VAL`|What to do if the render command returns data on stderr but exit code is 0. If `VAL` unset ignore, if `print` print on stderr and if `error` raise exception|
@@ -21,7 +22,7 @@
 |`    timeout: TIMEOUT`|Wait timeout<br>e.g.:`5m`|
 |`values: PATH`|Template file, it will be render and pass with `-f` to helm.<br>:triangular_flag_on_post:|
 |`variables:`|Global variables.|
-|`  VAR_NAME: VAR_VALUE`|`VAR_VALUE` :heavy_dollar_sign:|
+|`  VAR_NAME: VAR_VALUE`|`VAR_VALUE`<br>&nbsp;&nbsp;:heavy_dollar_sign:<br>&nbsp;&nbsp;If `null`, the variable is deleted from environment.|
 |`releases:`|Releases|
 |`  RELEASE_NAME:`|:triangular_flag_on_post: :heavy_dollar_sign:|
 |`    variables:`|Local variables.|
