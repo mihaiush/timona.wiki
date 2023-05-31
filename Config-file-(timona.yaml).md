@@ -22,7 +22,7 @@
 |`    timeout: TIMEOUT`|Wait timeout<br>e.g.:`5m`|
 |`values: PATH`|Template file, it will be render and pass with `-f` to helm.<br>:triangular_flag_on_post:|
 |`variables:`|Global variables.|
-|`  VAR_NAME: VAR_VALUE`|`VAR_VALUE`<br>&nbsp;&nbsp;:heavy_dollar_sign:<br>&nbsp;&nbsp;If `null`, the variable is deleted from environment.|
+|`  VAR_NAME: VAR_VALUE`|`VAR_VALUE`:<br>&nbsp;&nbsp;:heavy_dollar_sign:<br>&nbsp;&nbsp;if `null`, the variable is deleted from environment|
 |`releases:`|Releases|
 |`  RELEASE_NAME:`|:triangular_flag_on_post: :heavy_dollar_sign:|
 |`    variables:`|Local variables.|
