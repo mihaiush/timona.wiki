@@ -48,7 +48,7 @@ config:
     wait: true
     timeout: 10m
 
-values: 't_values_{{ .Env.STAGE }}'.yaml
+values: 't_values_{{ .Env.STAGE }}.yaml'
 
 variables:
     NAMESPACE: '{{ .Env.PRODUCT }}'
