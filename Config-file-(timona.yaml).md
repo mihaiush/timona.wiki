@@ -2,7 +2,7 @@
 
 |Section<br><br><img width=600>|Description<br>:triangular_flag_on_post: `required`<br>:heavy_dollar_sign: `can contain envvars`|
 |:--|:--|
-|`#+FILE`|Include another file in place before yaml de-serialization. If name starts with `http(s)://` it is pulled from a remote server. Useful if you want to define yaml anchors in one file style="color:blue;"and use them in another one.|
+|`#+FILE`|Include another file in place before yaml de-serialization. If name starts with `http(s)://` it is pulled from a remote server. Useful if you want to define yaml anchors in one file and use them in another one.|
 |`include:`|Include data from another yaml file. Included data is deep-merged.|
 |`  - FILE`|local|
 |`  - https://SERVER/FILE`|remote|
