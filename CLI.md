@@ -25,7 +25,7 @@ You need to run timona in the root folder of the helm chart. _timona.yaml_ has t
 |`template`|`template -f ${VALUES_FILE} ${RELEASE} .`|
 |`debug`|`upgrade -i --debug --dry-run -f ${VALUES_FILE} ${RELEASE} .`|
 |`diff`|`diff upgrade -f ${VALUES_FILE} ${RELEASE} .`|
-|`deploy`|`upgrade -i -f ${VALUES_FILE} ${RELEASE} .`|
+|`deploy`|`upgrade --debug -i -f ${VALUES_FILE} ${RELEASE} .`|
 |`status`|`list -f "^${RELEASE}$"`|
 |`delete`|`uninstall --debug ${RELEASE}`|
 
