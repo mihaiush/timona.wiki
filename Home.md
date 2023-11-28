@@ -1,7 +1,7 @@
 # About timona
 A command line tool to automate Helm deployments.
 
-In Romanian language "timona" /tiˈmona/ is the ship's wheel.
+In Romanian language "timona" `/tiˈmona/` is the ship's wheel.
 
 # What can it do ?
 Starting from an yaml configuration file placed in the root of a helm chart you can:
